@@ -2,7 +2,7 @@
 
 A full-stack web-based tourism booking system built with Java Servlets, JSP, JDBC, and MySQL.
 
-contributors-
+CONTRIBUTORS-
 1.Arnab Mal
 2.Ashutosh Kumar Pathak
 3.Asmi Rathore Singh
