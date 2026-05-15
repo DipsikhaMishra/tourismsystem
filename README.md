@@ -1,6 +1,7 @@
-##CONTRIBUTORS-
--Arnab Mal
--Ashutosh Kumar Pathak
-3.Asmi Rathore Singh
-4.Dipshikha Mishra
-5.Ayushi Kumari Shaw
+
+## Team Members
+- Arnab Mal
+- Ashutosh Kumar Pathak
+- Asmi Rathore Singh
+- Dipshikha Mishra
+- Ayushi Kumari Shaw
